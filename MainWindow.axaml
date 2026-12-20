@@ -1,0 +1,209 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="using:Restaurante"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="700"
+        x:Class="Restaurante.MainWindow"
+        Title="Restaurante"
+        Width="800"
+        Height="700"
+        Background="{DynamicResource FondoVentana}">
+
+    <Window.Styles>
+        <Style Selector="TextBlock.titulo">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextoPrincipal}"/>
+        </Style>
+
+        <Style Selector="TextBlock.cartaRestaurante">
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextoSecundario}"/>
+        </Style>
+
+        <Style Selector="Button">
+            <Setter Property="Background" Value="{DynamicResource FondoBoton}"/>
+            <Setter Property="Foreground" Value="{DynamicResource TextoBoton}"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="CornerRadius" Value="10"/>
+        </Style>
+    </Window.Styles>
+
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.ThemeDictionaries>
+
+                <!-- TEMA CLARO -->
+                <ResourceDictionary x:Key="Light">
+                    <SolidColorBrush x:Key="FondoVentana">#F5F0E6</SolidColorBrush>
+                    <SolidColorBrush x:Key="FondoPanel">#FFFFFF</SolidColorBrush>
+                    <SolidColorBrush x:Key="FondoCabecera">#263D32</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="FondoPlato">#F5F0E6</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordePlato">#536B4F</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="FondoBoton">#C87952</SolidColorBrush>
+                    <SolidColorBrush x:Key="TextoBoton">#FFFFFF</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="TextoPrincipal">#263D32</SolidColorBrush>
+                    <SolidColorBrush x:Key="TextoSecundario">#59645A</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="FondoValoracion">#FFFFFF</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordeValoracion">#D8C9A8</SolidColorBrush>
+
+                    <!-- TARJETA PLATO - TEMA CLARO -->
+                    <SolidColorBrush x:Key="FondoTarjetaPlato">#F5F0E6</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordeTarjetaPlato">#536B4F</SolidColorBrush>
+                    <SolidColorBrush x:Key="NombrePlato">#263D32</SolidColorBrush>
+                    <SolidColorBrush x:Key="DescripcionPlato">#263D32</SolidColorBrush>
+                    <SolidColorBrush x:Key="PrecioPlato">#C87952</SolidColorBrush>
+                    <SolidColorBrush x:Key="TextoValoracionPlato">#D69E00</SolidColorBrush>
+                    <SolidColorBrush x:Key="FondoValoracionPlato">#FFFFFF</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordeValoracionPlato">#D8C9A8</SolidColorBrush>
+
+                </ResourceDictionary>
+
+                <!-- TEMA OSCURO -->
+                <ResourceDictionary x:Key="Dark">
+                    <SolidColorBrush x:Key="FondoVentana">#17212D</SolidColorBrush>
+                    <SolidColorBrush x:Key="FondoPanel">#263445</SolidColorBrush>
+                    <SolidColorBrush x:Key="FondoCabecera">#101A27</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="FondoPlato">#344B65</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordePlato">#597C9F</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="FondoBoton">#527FA9</SolidColorBrush>
+                    <SolidColorBrush x:Key="TextoBoton">#FFFFFF</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="TextoPrincipal">#F5F0E6</SolidColorBrush>
+                    <SolidColorBrush x:Key="TextoSecundario">#D0DCE8</SolidColorBrush>
+
+                    <SolidColorBrush x:Key="FondoValoracion">#263445</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordeValoracion">#597C9F</SolidColorBrush>
+
+                    <!-- TARJETA PLATO - TEMA OSCURO -->
+                    <SolidColorBrush x:Key="FondoTarjetaPlato">#527FA9</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordeTarjetaPlato">#263445</SolidColorBrush>
+                    <SolidColorBrush x:Key="NombrePlato">#F5F0E6</SolidColorBrush>
+                    <SolidColorBrush x:Key="DescripcionPlato">#D0DCE8</SolidColorBrush>
+                    <SolidColorBrush x:Key="PrecioPlato">#17212D</SolidColorBrush>
+                    <SolidColorBrush x:Key="TextoValoracionPlato">#527FA9</SolidColorBrush>
+                    <SolidColorBrush x:Key="FondoValoracionPlato">#263445</SolidColorBrush>
+                    <SolidColorBrush x:Key="BordeValoracionPlato">#263445</SolidColorBrush>
+
+                </ResourceDictionary>
+
+            </ResourceDictionary.ThemeDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+
+
+    <Grid RowDefinitions="Auto, *, Auto" Margin="0,15,0,15">
+
+        <!-- Cabecera -->
+        <Border Grid.Row="0" Margin="25,0,25,0" Background="{DynamicResource FondoCabecera}" CornerRadius="12" Padding="15">
+            
+            <StackPanel Spacing="15">
+
+                <TextBlock Text="Restaurante" FontSize="32" FontWeight="Bold" Foreground="#FFFFFF"></TextBlock>
+                <TextBlock Text="Carta del restaurante" Classes="cartaRestaurante"></TextBlock>
+                <ToggleSwitch x:Name="TemaOscuro" OffContent="Modo claro" OnContent="Modo oscuro"
+                    IsCheckedChanged="TemaOscuro_Changed" />
+
+            </StackPanel>
+
+        </Border>
+        
+        <ScrollViewer Grid.Row="1" Margin="25,15,25,0" HorizontalScrollBarVisibility="Disabled" VerticalScrollBarVisibility="Auto">
+            <StackPanel Spacing="15">
+
+                <!-- nuestros platos -->
+                <Border Margin="25,0,25,0" Background="{DynamicResource FondoPanel}" CornerRadius="12" Padding="20">
+
+                    <Grid RowDefinitions="Auto,*">
+
+                        <TextBlock Grid.Row="0" Text="Nuestros platos:" Classes="titulo"/>
+
+                        <ScrollViewer Grid.Row="1" Margin="0,15,0,0" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled">
+
+                            <StackPanel Orientation="Horizontal" Spacing="15">
+
+                                <local:TarjetaPlato
+                                    x:Name="PlatoHamburguesa"
+                                    Nombre="Hamburguesa especial"
+                                    Descripcion="Hamburguesa con queso, lechuga y tomate"
+                                    Precio="8.99"
+                                    Valoracion="★ 4.5"
+                                    Disponible="True"
+                                    DisponibilidadCambiada="Restaurante_DisponibilidadCambiada" />
+
+                                <local:TarjetaPlato
+                                    x:Name="PlatoPizza"
+                                    Nombre="Pizza cuatro quesos"
+                                    Descripcion="Pizza con cuatro quesos diferentes"
+                                    Precio="10.99"
+                                    Valoracion="★ 4.2"
+                                    Disponible="False"
+                                    DisponibilidadCambiada="Restaurante_DisponibilidadCambiada" />
+
+                                <local:TarjetaPlato
+                                    x:Name="PlatoPasta"
+                                    Nombre="Pasta carbonara"
+                                    Descripcion="Pasta con salsa de huevo y panceta"
+                                    Precio="9.99"
+                                    Valoracion="★ 4.0"
+                                    Disponible="True"
+                                    DisponibilidadCambiada="Restaurante_DisponibilidadCambiada" />
+
+                                <local:TarjetaPlato
+                                    x:Name="PlatoEnsalada"
+                                    Nombre="Ensalada César"
+                                    Descripcion="Ensalada con pollo, lechuga y salsa César"
+                                    Precio="7.50"
+                                    Valoracion="★ 4.3"
+                                    Disponible="True"
+                                    DisponibilidadCambiada="Restaurante_DisponibilidadCambiada" />
+
+                            </StackPanel>
+
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+
+                <!-- resumen de disponibilidad -->
+                <Border Margin="25,0,25,0" Background="{DynamicResource FondoPanel}" CornerRadius="12" Padding="20">
+
+                    <StackPanel Spacing="15">
+
+                        <TextBlock Text="Resumen de disponibilidad:" Classes="titulo"/>
+
+                        <TextBlock x:Name="ResumenDisponibilidad" Text="Platos disponibles: 3 de 4" FontSize="16"
+                            Foreground="{DynamicResource TextoPrincipal}"/>
+
+                    </StackPanel>
+
+                </Border>
+
+                <!-- acciones del restaurante -->
+                <Border Margin="25,0,25,0" Background="{DynamicResource FondoCabecera}" CornerRadius="12" Padding="15">
+                    
+                    <StackPanel Spacing="10">
+                        
+                        <TextBlock Text="Acciones del restaurante" FontWeight="Bold" FontSize="18" Foreground="#FFFFFF"></TextBlock>
+                        <Button Content="Agotar platos" Click="AgotarPlatos_Click" HorizontalAlignment="Left"
+                            ></Button>
+                        <Button Content="Restaurar platos" Click="RestaurarPlatos_Click" HorizontalAlignment="Left"
+                            ></Button>
+                        
+                    </StackPanel>
+
+                </Border>
+
+            </StackPanel>
+        </ScrollViewer>
+
+
+    </Grid>    
+    
+</Window>
